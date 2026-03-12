@@ -18,7 +18,7 @@ namespace AdvertisingAgency.Tests
         [Test]
         public void CalculateCost_WithoutDiscount_ReturnsFullCost()
         {
-            decimal result = calculator.CalculateCost(10, 1000m, 0m);
+            decimal result = calculator.CalculateCost(10, 1001m, 0m);
             Assert.That(result, Is.EqualTo(10000m));
         }
 
