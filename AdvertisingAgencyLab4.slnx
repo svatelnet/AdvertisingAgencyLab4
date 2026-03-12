@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AdvertisingAgency.App/AdvertisingAgency.App.csproj" />
+  <Project Path="AdvertisingAgency.Tests/AdvertisingAgency.Tests.csproj" Id="8fbd9664-005e-4f2e-9387-20976bf93de5" />
+  <Project Path="AdvertisingAgency.Tools/AdvertisingAgency.Tools.csproj" />
+</Solution>
